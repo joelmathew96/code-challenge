@@ -1,0 +1,54 @@
+<html>
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fancy Form</title>
+
+  <!-- You may add more stuff here -->
+  <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- You may reorganise the whole HTML, as long as your form achieves the same effect. -->
+  <form id="swap-form">
+  <h5>Swap</h5>
+
+  <!-- FROM -->
+  <div class="field-group">
+    <label>Amount to send</label>
+    <div class="input-row">
+      <input type="number" id="input-amount" placeholder="0.00" min="0" step="any" />
+      <div class="token-select">
+        <img id="from-icon" class="token-icon" />
+        <select id="from-token"></select>
+      </div>
+    </div>
+  </div>
+
+  <!-- SWAP BUTTON -->
+  <div class="center">
+    <button type="button" id="swap-direction">⇅</button>
+  </div>
+
+  <!-- TO -->
+  <div class="field-group">
+    <label>Amount to receive</label>
+    <div class="input-row">
+      <input type="number" id="output-amount" placeholder="0.00" readonly />
+      <div class="token-select">
+        <img id="to-icon" class="token-icon" />
+        <select id="to-token"></select>
+      </div>
+    </div>
+  </div>
+
+  <p id="rate-info" class="rate"></p>
+  <p id="error-msg" class="error"></p>
+
+  <button type="submit" class="confirm-btn">CONFIRM SWAP</button>
+</form>
+  <script src="script.js"></script>
+</body>
+
+</html>
